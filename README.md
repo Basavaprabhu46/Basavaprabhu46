@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/lab/aperture.svg" alt="Basava Prabhu · Computer Science at PES University, Bengaluru">
+<img width="100%" src="./assets/lab/aperture-pes.svg" alt="Basava Prabhu · Computer Science at PES University, Bengaluru">
 
 **I build the diagrams I wish I had in class.** When I learnt PCA, I wanted to grab the axis and turn it. When I studied Hadoop, I wanted to switch off a machine and watch the cluster recover. Now you can try both.
 
