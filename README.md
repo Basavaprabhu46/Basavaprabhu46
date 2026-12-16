@@ -1,156 +1,72 @@
-<div align="center">
+<img width="100%" src="./assets/lab/aperture.svg" alt="Basava Prabhu · Computer Science at PES University, Bengaluru">
 
-<img src="./assets/hero.svg" width="100%" alt="Basava Prabhu — AI, Machine Learning, and Creative Development" />
+**I build the diagrams I wish I had in class.** When I learnt PCA, I wanted to grab the axis and turn it. When I studied Hadoop, I wanted to switch off a machine and watch the cluster recover. Now you can try both.
 
-<h3>👋 Hey there! I'm Basava — curious about the math behind intelligent systems.</h3>
-<p><b>CSE undergraduate at PES University, Bengaluru</b><br/>Building things. Understanding how they work. Making them feel right.</p>
+[Portfolio ↗](https://portfolio-nine-rho-v864b2vpx6.vercel.app) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/basavaprabhu46/) &nbsp; · &nbsp; [Email](mailto:basavaprabhu046@gmail.com) &nbsp; · &nbsp; [Project index](#project-index)
 
-<a href="https://portfolio-nine-rho-v864b2vpx6.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-17182e?style=for-the-badge&logoColor=a99aff&logo=googlechrome" /></a>
-<a href="https://www.linkedin.com/in/basavaprabhu46/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-17182e?style=for-the-badge&logoColor=59d9ed&logo=linkedin" /></a>
-<a href="mailto:basavaprabhu046@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-17182e?style=for-the-badge&logoColor=f4a8dd&logo=gmail" /></a>
+## 01 &nbsp; HDFS Anatomy
 
-<p><a href="#about">About</a> · <a href="#projects">Projects</a> · <a href="#toolkit">Toolkit</a> · <a href="#stats">Stats</a> · <a href="#beyond-code">Beyond code</a></p>
-</div>
+**Where does a 300 MiB file go when you hit save?**
 
-<br/>
+<a href="https://basavaprabhu46.github.io/HDFS-Anatomy/"><img width="100%" src="https://raw.githubusercontent.com/Basavaprabhu46/HDFS-Anatomy/main/preview.jpg" alt="HDFS Anatomy simulator showing the client, NameNode and five DataNodes"></a>
 
-<h2 id="about">🧠 A little about me</h2>
+Write the file, then open **Block atlas** and pick a block. Find both copies. Before you stop one of those workers in **Failure lab**, guess which machine will get the replacement copy.
 
-I'm a **3rd-year Computer Science student** interested in **AI, ML, and how LLMs work under the hood**. I enjoy connecting theory with things I can build — whether that's a RAG pipeline, a visual explanation of linear algebra, or a network controller.
+**[Launch the simulator ↗](https://basavaprabhu46.github.io/HDFS-Anatomy/)** &nbsp; · &nbsp; [View source](https://github.com/Basavaprabhu46/HDFS-Anatomy)
 
-I bring the same curiosity to **photography, art, and design**. For me, understanding a system and making it understandable to someone else go hand in hand.
-
-> **What connects my work:** exploring intelligent systems, turning math into intuition, and building useful interfaces.
-
-<br/>
-
-<h2 id="projects">🚀 Projects worth opening</h2>
-<p>A selection spanning applied AI, machine learning, interactive math, and systems.</p>
+## Four experiments in machine learning
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Basavaprabhu46/NeuralViz"><img src="./assets/neuralviz.svg" width="100%" alt="NeuralViz — 01 / MODEL EXPLORATION" /></a>
-<h3>See what is inside the network.</h3>
-<p>Drop a PyTorch checkpoint into your browser to explore layers, weights, biases, and simulated forward-pass activations.</p>
-<p><sub>Single-file app · Local processing · Interactive canvas</sub></p>
-<p><code>JavaScript</code> <code>Canvas</code> <code>PyTorch checkpoints</code></p>
-<p><a href="https://github.com/Basavaprabhu46/NeuralViz"><b>Explore NeuralViz →</b></a></p>
+<a href="https://basavaprabhu46.github.io/pca-variance-interactive-visualiser/"><img width="100%" src="./assets/lab/shadow.svg" alt="Points casting shadows onto a rotating PCA axis"></a>
+<h3><a href="https://basavaprabhu46.github.io/pca-variance-interactive-visualiser/">The Shadow Machine ↗</a></h3>
+<p>Rotate the beam until the shadows spread as far apart as possible. Then reveal the first principal component. How close were you?</p>
+<sub><a href="https://github.com/Basavaprabhu46/pca-variance-interactive-visualiser">View source</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Basavaprabhu46/Vigilex-AI"><img src="./assets/vigilex.svg" width="100%" alt="Vigilex AI — 02 / APPLIED AI" /></a>
-<h3>From documents to grounded answers.</h3>
-<p>A team-built privacy-policy research assistant combining local embeddings, legal-document retrieval, and a map-reduce analysis pipeline.</p>
-<p><sub>Document upload · Source-grounded Q&amp;A · Policy analysis</sub></p>
-<p><code>Python</code> <code>Flask</code> <code>LangChain</code> <code>ChromaDB</code></p>
-<p><a href="https://github.com/Basavaprabhu46/Vigilex-AI"><b>Explore Vigilex AI →</b></a></p>
+<a href="https://basavaprabhu46.github.io/bias-variance-lab/"><img width="100%" src="./assets/lab/fit.svg" alt="Different curves fitted to noisy samples"></a>
+<h3><a href="https://basavaprabhu46.github.io/bias-variance-lab/">Bias–Variance Lab ↗</a></h3>
+<p>Draw a curve through the training points. Now check your score on the hidden points. Can a simpler curve beat it?</p>
+<sub><a href="https://github.com/Basavaprabhu46/bias-variance-lab">View source</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Basavaprabhu46/bike-rental-forecasting"><img src="./assets/forecasting.svg" width="100%" alt="Bike Rental Forecasting — 03 / MACHINE LEARNING" /></a>
-<h3>Turn patterns into predictions.</h3>
-<p>Predict hourly and daily demand using time and weather features, with chronological splits and time-series cross-validation.</p>
-<p><sub>Model comparison · Ablation studies · Error analysis</sub></p>
-<p><code>Python</code> <code>pandas</code> <code>scikit-learn</code></p>
-<p><a href="https://github.com/Basavaprabhu46/bike-rental-forecasting"><b>Explore Bike Rental Forecasting →</b></a></p>
+<a href="https://basavaprabhu46.github.io/performance-metrics-in-machine-learning/"><img width="100%" src="./assets/lab/threshold.svg" alt="Two overlapping populations split by a classification threshold"></a>
+<h3><a href="https://basavaprabhu46.github.io/performance-metrics-in-machine-learning/">Where do you draw the line? ↗</a></h3>
+<p>Drag a threshold across 420 simulated patients. How many false alarms would you accept to catch one more case?</p>
+<sub><a href="https://github.com/Basavaprabhu46/performance-metrics-in-machine-learning">View source</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Basavaprabhu46/pca-variance-interactive-visualiser"><img src="./assets/pca.svg" width="100%" alt="The Shadow Machine — 04 / INTERACTIVE MATH" /></a>
-<h3>Make linear algebra click.</h3>
-<p>Move data points and rotate a projection axis to discover the direction of maximum variance — an interactive introduction to PCA.</p>
-<p><sub>Editable data cloud · Live variance · Zero dependencies</sub></p>
-<p><code>JavaScript</code> <code>PCA</code> <code>Visualization</code></p>
-<p><a href="https://github.com/Basavaprabhu46/pca-variance-interactive-visualiser"><b>Explore The Shadow Machine →</b></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Basavaprabhu46/sdn-topology-detector"><img src="./assets/sdn.svg" width="100%" alt="SDN Topology Detector — 05 / COMPUTER NETWORKS" /></a>
-<h3>Watch the network change.</h3>
-<p>Track switch and link events with a Ryu controller and Mininet, updating the topology map and timestamped event logs.</p>
-<p><sub>OpenFlow 1.3 · MAC learning · Link-event monitoring</sub></p>
-<p><code>Python</code> <code>Mininet</code> <code>Ryu</code></p>
-<p><a href="https://github.com/Basavaprabhu46/sdn-topology-detector"><b>Explore SDN Topology Detector →</b></a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Basavaprabhu46/Latent-Semantic-Analysis-SMS-Spam-Detection"><img src="./assets/spam.svg" width="100%" alt="LSA-SpamGuard — 06 / NLP FOUNDATIONS" /></a>
-<h3>Find the signal in the message.</h3>
-<p>Classify SMS messages using TF-IDF, truncated SVD, and cosine similarity to class centroids, with held-out evaluation.</p>
-<p><sub>Latent semantic space · Precision/recall tradeoff</sub></p>
-<p><code>NumPy</code> <code>scikit-learn</code> <code>Jupyter</code></p>
-<p><a href="https://github.com/Basavaprabhu46/Latent-Semantic-Analysis-SMS-Spam-Detection"><b>Explore LSA-SpamGuard →</b></a></p>
+<a href="https://basavaprabhu46.github.io/NeuralViz/"><img width="100%" src="./assets/lab/weights.svg" alt="A signal travelling through a four-layer neural network"></a>
+<h3><a href="https://basavaprabhu46.github.io/NeuralViz/">NeuralViz ↗</a></h3>
+<p>Choose <b>Load demo</b>, then <b>Run</b>. Follow the signal layer by layer. Switch from ReLU to sigmoid and run the same input again.</p>
+<sub><a href="https://github.com/Basavaprabhu46/NeuralViz">View source</a></sub>
 </td>
 </tr>
 </table>
 
-<br/>
+## Project index
 
-<h2 id="toolkit">🛠️ Tools I build with</h2>
+| Area | What I built |
+| --- | --- |
+| Applied AI | [Vigilex AI](https://github.com/Basavaprabhu46/Vigilex-AI) · A team project that retrieves passages from privacy laws to answer policy questions. |
+| NLP | [LSA-SpamGuard](https://github.com/Basavaprabhu46/Latent-Semantic-Analysis-SMS-Spam-Detection) · Classifies texts by comparing them with spam and legitimate messages in a shared semantic space. |
+| Forecasting | [Bike Rental Forecasting](https://github.com/Basavaprabhu46/bike-rental-forecasting) · Tests how well time and weather predict demand on future dates. |
+| Networks | [SDN Topology Detector](https://github.com/Basavaprabhu46/sdn-topology-detector) · Tracks links going down and coming back up in Mininet with a Ryu controller. |
+| Systems | [PES-VCS](https://github.com/Basavaprabhu46/PES2UG24CS109-pes-vcs) · A local version control system with file snapshots and commit history. |
+| Sound &amp; play | [Morse Code Translator](https://github.com/Basavaprabhu46/MorseCodeTranslator) · [Snake in C++](https://github.com/Basavaprabhu46/Snake-Game) · [Reaction Time Tester](https://github.com/Basavaprabhu46/43_reaction-time-tester) |
 
-<h4>Languages</h4>
-<p>
-<img alt="Python" src="https://img.shields.io/badge/Python-17182e?style=for-the-badge&logoColor=a99aff&logo=python" />
-<img alt="C" src="https://img.shields.io/badge/C-17182e?style=for-the-badge&logoColor=59d9ed&logo=c" />
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-17182e?style=for-the-badge&logoColor=f4a8dd&logo=javascript" />
-</p>
+<details>
+<summary>More from my workbench</summary>
 
-<h4>AI, ML & data</h4>
-<p>
-<img alt="NumPy" src="https://img.shields.io/badge/NumPy-17182e?style=for-the-badge&logoColor=a99aff&logo=numpy" />
-<img alt="pandas" src="https://img.shields.io/badge/pandas-17182e?style=for-the-badge&logoColor=59d9ed&logo=pandas" />
-<img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-17182e?style=for-the-badge&logoColor=f4a8dd&logo=scikitlearn" />
-<img alt="LangChain" src="https://img.shields.io/badge/LangChain-17182e?style=for-the-badge&logoColor=a99aff&logo=langchain" />
-<img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-17182e?style=for-the-badge&logoColor=59d9ed" />
-</p>
+- **Databases** &nbsp; [SQLite Playground](https://github.com/Basavaprabhu46/SQLite-playground) · [Hotel Booking System](https://github.com/Basavaprabhu46/L5_43_hotel_booking_system)
+- **Software engineering** &nbsp; [Lab submissions](https://github.com/Basavaprabhu46/SE-lab-submissions) · [Warranty Claims](https://github.com/Basavaprabhu46/L6_L7_43_warranty_claims) · [Warranty Claims Lab 7](https://github.com/Basavaprabhu46/lab7_warranty_claims)
+- **Design** &nbsp; [Portfolio source](https://github.com/Basavaprabhu46/portfolio)
 
-<h4>Web & databases</h4>
-<p>
-<img alt="React" src="https://img.shields.io/badge/React-17182e?style=for-the-badge&logoColor=a99aff&logo=react" />
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-17182e?style=for-the-badge&logoColor=59d9ed&logo=nodedotjs" />
-<img alt="Express" src="https://img.shields.io/badge/Express-17182e?style=for-the-badge&logoColor=f4a8dd&logo=express" />
-<img alt="Flask" src="https://img.shields.io/badge/Flask-17182e?style=for-the-badge&logoColor=a99aff&logo=flask" />
-<img alt="HTML5" src="https://img.shields.io/badge/HTML5-17182e?style=for-the-badge&logoColor=59d9ed&logo=html5" />
-<img alt="CSS3" src="https://img.shields.io/badge/CSS3-17182e?style=for-the-badge&logoColor=f4a8dd&logo=css" />
-<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-17182e?style=for-the-badge&logoColor=a99aff&logo=mongodb" />
-</p>
+</details>
 
-<h4>Creative studio</h4>
-<p>
-<img alt="Blender" src="https://img.shields.io/badge/Blender-17182e?style=for-the-badge&logoColor=a99aff&logo=blender" />
-<img alt="Photoshop" src="https://img.shields.io/badge/Photoshop-17182e?style=for-the-badge&logoColor=59d9ed&logo=adobephotoshop" />
-<img alt="Lightroom" src="https://img.shields.io/badge/Lightroom-17182e?style=for-the-badge&logoColor=f4a8dd&logo=adobelightroom" />
-<img alt="Digital Art" src="https://img.shields.io/badge/Digital%20Art-17182e?style=for-the-badge&logoColor=a99aff" />
-</p>
+---
 
-**Foundations:** Data structures & algorithms · Algorithm design · Operating systems · Computer networks · Linear algebra
-
-<br/>
-
-<h2 id="stats">📊 GitHub stats</h2>
-
-<div align="center">
-<a href="https://github.com/Basavaprabhu46"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Basavaprabhu46&theme=tokyonight" width="100%" alt="GitHub contribution overview for Basavaprabhu46" /></a>
-<br/>
-<a href="https://github.com/Basavaprabhu46"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Basavaprabhu46&theme=tokyonight" width="49%" alt="GitHub totals: stars, commits, pull requests, issues, and contributions" /></a>
-<a href="https://github.com/Basavaprabhu46?tab=repositories"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Basavaprabhu46&theme=tokyonight" width="49%" alt="Most used languages by repository count" /></a>
-<p><sub>Cards refresh periodically. Language distribution is based on repository count.</sub></p>
-</div>
-
-<br/>
-
-<h2 id="beyond-code">🎨 A creative life beyond the terminal</h2>
-
-**Core Member, Pixelloid — PES University's media club** *(2024–Present)*
-
-When I'm not debugging or exploring a new concept, you'll find me with a camera, making art, or working on a design. Different tools, same curiosity.
-
-<p align="center"><b>📸 Photography &nbsp; / &nbsp; 🎨 Art &nbsp; / &nbsp; ✦ Design</b></p>
-
-<br/>
-
-<div align="center">
-<p><i>“Curious about the math behind intelligent systems.”</i></p>
-<p><a href="https://www.linkedin.com/in/basavaprabhu46/">Let's connect</a> · <a href="https://github.com/Basavaprabhu46?tab=repositories">Explore all repositories</a></p>
-<img src="./assets/footer.svg" width="100%" alt="Violet and cyan flowing wave" />
-</div>
+I also shoot for **Pixelloid**, the media club at PES University. If you’ve got a concept that’s hard to picture, [send it my way](mailto:basavaprabhu046@gmail.com). It might become my next visualiser.
